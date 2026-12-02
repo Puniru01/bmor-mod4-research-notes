@@ -1,0 +1,420 @@
+{
+  "status": "PASS: external exact interval replay; not a Lean proof",
+  "all_cell_counts_regenerated_in_this_replay": false,
+  "count_statistics_status": "Stored cell counts were read from the certificate; selected cells and both endpoint totals were independently recomputed. Use --resieve for full cell regeneration.",
+  "cubic_moments_regenerated_in_this_replay": true,
+  "cubic_generator_stderr": "n=8000000000 root=89442 large_nodes=89442 states=178885 state_bytes=22897280 odd_base_primes=8659 quotient_updates=13229463 moment_updates=105835704 sieve_seconds=0.288404 total_seconds=0.302995 max_initial_cube_at_cap=326253906403531249990968749993625000000 all_checked_arithmetic_passed=true",
+  "seed": {
+    "n": 8000000000,
+    "scale": "1152921504606846976",
+    "degree": 3,
+    "variance_upper": true,
+    "nodes": 74,
+    "small_nodes_independently_checked": 57,
+    "bytes": 5497,
+    "sha256": "1f077a9a13d1fb76cb418778ca7dbcaf5202af024deb9e37bcf0a5ab4a48ddd6",
+    "psi_scaled_bounds": [
+      [
+        "4611566741374623601443799172",
+        "4611758331702576465246704321"
+      ],
+      [
+        "4611570079627827725483363654",
+        "4611761664491906620717431236"
+      ]
+    ],
+    "deviation_integer_enclosures": [
+      [
+        -103457,
+        62722
+      ],
+      [
+        -100561,
+        65613
+      ]
+    ],
+    "prime_counts": [
+      "183889594",
+      "183894059"
+    ],
+    "nontrivial_prime_power_events": [
+      8912,
+      182
+    ],
+    "roots": [
+      [
+        2,
+        89442
+      ],
+      [
+        3,
+        2000
+      ],
+      [
+        4,
+        299
+      ],
+      [
+        5,
+        95
+      ],
+      [
+        6,
+        44
+      ],
+      [
+        7,
+        25
+      ],
+      [
+        8,
+        17
+      ],
+      [
+        9,
+        12
+      ],
+      [
+        10,
+        9
+      ],
+      [
+        11,
+        7
+      ],
+      [
+        12,
+        6
+      ],
+      [
+        13,
+        5
+      ],
+      [
+        14,
+        5
+      ],
+      [
+        15,
+        4
+      ],
+      [
+        16,
+        4
+      ],
+      [
+        17,
+        3
+      ],
+      [
+        18,
+        3
+      ],
+      [
+        19,
+        3
+      ],
+      [
+        20,
+        3
+      ]
+    ],
+    "seed_budget_using_log_23": "200000000/483",
+    "seed_margin_floor": [
+      310622,
+      313517
+    ],
+    "lean_verified": false
+  },
+  "independent_endpoint_counts": [
+    [
+      8000000000,
+      183889594,
+      183894059
+    ],
+    [
+      800000000000,
+      15170671955,
+      15170711571
+    ]
+  ],
+  "interval_certificate": {
+    "status": "external exact-integer interval computation; not Lean checked",
+    "start": 8000000000,
+    "end": 800000000000,
+    "integer_count": 792000000001,
+    "rows": 86812,
+    "grid": {
+      "first_denominator": 32768,
+      "second_denominator": 16384,
+      "change_at": 16000000000,
+      "formula": "right=min(next stop,end,left+4*floor(left/(4*denominator)))",
+      "stops": [
+        16000000000,
+        20000000000,
+        80000000000
+      ]
+    },
+    "scale": 1125899906842624,
+    "logarithm_terms": 18,
+    "budget_formula": "floor(left * scale^2 / (840 * log_upper_scaled(right)))",
+    "budget_justification": "n >= left and log(n) <= log(right); no monotonicity of x/log(x) used",
+    "prime_counts_increment": [
+      14986782361,
+      14986817512
+    ],
+    "prime_power_counts": [
+      62785,
+      445
+    ],
+    "prime_powers_by_exponent": {
+      "2": 62222,
+      "3": 847,
+      "4": 98,
+      "5": 28,
+      "6": 10,
+      "7": 6,
+      "8": 3,
+      "9": 3,
+      "10": 2,
+      "11": 1,
+      "12": 1,
+      "13": 1,
+      "14": 1,
+      "15": 1,
+      "16": 1,
+      "17": 1,
+      "21": 1,
+      "22": 1,
+      "23": 1,
+      "24": 1
+    },
+    "prime_power_events_sha256": "3aa52325227fa95ffa6b1a118964b3f6461334d184c40ae192a7617a32b99785",
+    "increment_interval_width_scaled": [
+      "1023911175945645698541",
+      "1023913495008642628586"
+    ],
+    "increment_interval_width_display": [
+      "909415.810165",
+      "909417.869906"
+    ],
+    "certificate": {
+      "max_prime_count": 891491,
+      "max_cell_width": 48823024,
+      "count_bits": 20,
+      "ascii_bytes": 1073433,
+      "canonical_ascii_sha256": "208225d93fae07ece7cc484165343d3de61fc1a8750ccc324c23509c622349ed"
+    },
+    "independently_sieved_cells": [
+      [
+        8000000000,
+        8000244140
+      ],
+      [
+        16000000000,
+        16000976560
+      ],
+      [
+        20000000000,
+        20001220700
+      ],
+      [
+        80000000000,
+        80004882812
+      ],
+      [
+        799965262428,
+        800000000000
+      ]
+    ],
+    "seed_cases": {
+      "cubic_variance": {
+        "seed_psi": [
+          [
+            3999896543,
+            4000062722
+          ],
+          [
+            3999899439,
+            4000065613
+          ]
+        ],
+        "passes": true,
+        "minimum_margin_scaled": [
+          "198435220487066785320",
+          "156294402370408421427"
+        ],
+        "minimum_margin_floor": [
+          176245,
+          138817
+        ],
+        "minimum_margin_display": [
+          "176245.880545",
+          "138817.315305"
+        ],
+        "worst_cell_lefts": [
+          16432485824,
+          18910126472
+        ],
+        "worst_sides": [
+          "lower",
+          "lower"
+        ],
+        "first_failure": null,
+        "endpoint_psi_scaled": [
+          [
+            "450359304159387396107234743",
+            "450360515171483960953346980"
+          ],
+          [
+            "450359430473131876532693135",
+            "450360641481918004841522297"
+          ]
+        ],
+        "endpoint_psi_integer_enclosures": [
+          [
+            399999415065,
+            400000490661
+          ],
+          [
+            399999527254,
+            400000602847
+          ]
+        ]
+      },
+      "symmetric_200000": {
+        "seed_psi": [
+          [
+            3999800000,
+            4000200000
+          ],
+          [
+            3999800000,
+            4000200000
+          ]
+        ],
+        "passes": true,
+        "minimum_margin_scaled": [
+          "72671842261685671445",
+          "44336041533884733491"
+        ],
+        "minimum_margin_floor": [
+          64545,
+          39378
+        ],
+        "minimum_margin_display": [
+          "64545.562017",
+          "39378.315305"
+        ],
+        "worst_cell_lefts": [
+          18743513748,
+          18910126472
+        ],
+        "worst_sides": [
+          "upper",
+          "lower"
+        ],
+        "first_failure": null,
+        "endpoint_psi_scaled": [
+          [
+            "450359195461632689799785911",
+            "450360669732771372495084452"
+          ],
+          [
+            "450359318514771040009005199",
+            "450360792788228785701233785"
+          ]
+        ],
+        "endpoint_psi_integer_enclosures": [
+          [
+            399999318522,
+            400000627939
+          ],
+          [
+            399999427815,
+            400000737234
+          ]
+        ]
+      },
+      "round1_precise": {
+        "seed_psi": [
+          [
+            3999986603,
+            3999996105
+          ],
+          [
+            3999989500,
+            3999999002
+          ]
+        ],
+        "passes": true,
+        "minimum_margin_scaled": [
+          "299833766097313502760",
+          "257694073880561981491"
+        ],
+        "minimum_margin_floor": [
+          266305,
+          228878
+        ],
+        "minimum_margin_display": [
+          "266305.880545",
+          "228878.315305"
+        ],
+        "worst_cell_lefts": [
+          16432485824,
+          18910126472
+        ],
+        "worst_sides": [
+          "lower",
+          "lower"
+        ],
+        "first_failure": null,
+        "endpoint_psi_scaled": [
+          [
+            "450359405557933006353952183",
+            "450360440167409866818263972"
+          ],
+          [
+            "450359531872803386686253199",
+            "450360566484599310147495033"
+          ]
+        ],
+        "endpoint_psi_integer_enclosures": [
+          [
+            399999505125,
+            400000424044
+          ],
+          [
+            399999617315,
+            400000536236
+          ]
+        ]
+      }
+    },
+    "seconds": 2.309,
+    "runtime_verification": {
+      "count_data_origin": "full C segmented-prime sieve over every cell",
+      "python_independent_check": "ordinary odd sieve on the listed sampled cells",
+      "second_independent_full_range_sieve": false,
+      "log_and_budget_arithmetic": "exact integers, scale 2^50",
+      "lean_kernel_verification": false
+    },
+    "independent_quotient_sieve_total_check": {
+      "start_counts": [
+        183889594,
+        183894059
+      ],
+      "end_counts": [
+        15170671955,
+        15170711571
+      ],
+      "differences": [
+        14986782361,
+        14986817512
+      ],
+      "matches": true,
+      "reference_origin": "separate count-only quotient sieve, audit_count_totals.c"
+    }
+  },
+  "lean_verified": false
+}

@@ -1,0 +1,4 @@
+Checking DyadicSeedNumbers.lean
+'BmorModFour.MomentSeed.boxOne_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BmorModFour.MomentSeed.boxThree_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0 in 24.8226697 seconds

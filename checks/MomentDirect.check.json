@@ -1,0 +1,12 @@
+{
+  "module": "MomentDirect",
+  "exit_code": 0,
+  "source_bytes": 748,
+  "compile_seconds": 102.36,
+  "queue_seconds": 125.12,
+  "peak_lean_working_set_bytes": 1774686208,
+  "output": [
+    "Checking MomentDirect.lean",
+    "'BmorModFour.Moments.direct_500' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

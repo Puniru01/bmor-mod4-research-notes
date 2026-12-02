@@ -1,0 +1,38 @@
+{
+  "format": "one 40-bit unsigned little-endian word per cell; low 20 bits c1, high 20 bits c3; no header or padding",
+  "start": 8000000000,
+  "end": 800000000000,
+  "rows": 86812,
+  "grid": {
+    "first_denominator": 32768,
+    "second_denominator": 16384,
+    "change_at": 16000000000,
+    "formula": "right=min(next stop,end,left+4*floor(left/(4*denominator)))",
+    "stops": [
+      16000000000,
+      20000000000,
+      80000000000
+    ]
+  },
+  "bits_per_count": 20,
+  "bytes_per_cell": 5,
+  "bytes": 434060,
+  "packed_sha256": "9549692e0363985d3931c34178512a77cf8c990a6fbcce9890ef343fc0afd08d",
+  "canonical_ascii_sha256": "208225d93fae07ece7cc484165343d3de61fc1a8750ccc324c23509c622349ed",
+  "canonical_ascii_bytes": 1073433,
+  "max_prime_count": 891491,
+  "prime_counts_increment": [
+    14986782361,
+    14986817512
+  ],
+  "moment_table_sha256": "1f077a9a13d1fb76cb418778ca7dbcaf5202af024deb9e37bcf0a5ab4a48ddd6",
+  "lean_verified": false,
+  "count_generation_cpu_seconds_observed": 522.47,
+  "source_sha256": {
+    "adaptive_counts.c": "1978097de56eed509d24ff33abc93ca2f1ded817a0c5a98d1af6a6df57eca993",
+    "check_adaptive_counts.py": "2b209f679698ddca281e191016585107c651a897cc4d7d3ba69e54d8cef915b5",
+    "audit_count_totals.c": "6dc42b4277ea4941c07c1bfd90b30159080a3306ae0b47298e51fce7903d0370",
+    "prime_moments_cubic.cpp": "1f23c697aa91eba3db202b63bc631995c1b1069a1d148bd0fe553c155c0a852c",
+    "check_cubic.py": "ad6f444331521c4cc17d753052a6843eb08b77a3037cd0e58dae300865a79fb5"
+  }
+}

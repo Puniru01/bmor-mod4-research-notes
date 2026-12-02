@@ -1,0 +1,4 @@
+Checking DyadicSeedRows.lean
+'BmorModFour.MomentSeed.seedOne_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BmorModFour.MomentSeed.seedThree_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BmorModFour.MomentSeed.seed_coprime_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]
